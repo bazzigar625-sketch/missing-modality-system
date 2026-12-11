@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Datasets & runtime artifacts
+data/raw/WESAD/
+data/raw/BIDMC/
+data/processed/*.parquet
+data/processed/*.csv
+experiments/results/*.db
+experiments/results/*.json
+models/*.joblib
+models/*.pt
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
